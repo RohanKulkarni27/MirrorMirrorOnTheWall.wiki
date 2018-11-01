@@ -2,9 +2,6 @@
 
 Image of interview with some Pace students:
 
-[[images/InterviewWithPaceStudent.jpg]]
-
-
 Questions asked:
 
 Would you use this type of mirror in your daily life? Would it be helpful?
