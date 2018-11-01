@@ -12,3 +12,5 @@ Team:-
 
 [Interviews](https://github.com/RohanKulkarni27/MirrorMirrorOnTheWall/wiki/Interviews)
 
+
+[Presentation](https://docs.google.com/presentation/d/1ftBVBKiDLxyZK0GTbFlDSFzejJuAKyE5OLemSTfnz8g/edit?usp=sharing)
