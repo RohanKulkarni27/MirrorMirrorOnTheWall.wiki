@@ -9,8 +9,18 @@ Team:-
 * Chandni Shah
 * Kinnari Jasoliya
 
-
+![TeamMembers](https://github.com/RohanKulkarni27/MirrorMirrorOnTheWall/blob/master/images/TeamMembers.jpeg)
 [Interviews](https://github.com/RohanKulkarni27/MirrorMirrorOnTheWall/wiki/Interviews)
 
+[Video Pitch](https://drive.google.com/open?id=1zg5dUaAHhcX6zOm9UAZRFl_tLtleoprt)
 
-[Presentation](https://docs.google.com/presentation/d/1ftBVBKiDLxyZK0GTbFlDSFzejJuAKyE5OLemSTfnz8g/edit?usp=sharing)
+[Research Presentation](https://docs.google.com/presentation/d/1V9zrzfBYujcKjb_uEVLkKUsWA_slXS_MIxbOVQoKvaQ/edit?usp=sharing)
+
+Persona Template
+
+[Draft of Final Presentation](https://docs.google.com/presentation/d/18cph6Fg3Sa6oFydbLuNLsxPbEv2Xh40MAZjrIsyGsuc/edit?usp=sharing)
+
+Prototype:
+
+![InterviewImage](https://github.com/RohanKulkarni27/MirrorMirrorOnTheWall/blob/master/images/Prototype.jpeg)
+
