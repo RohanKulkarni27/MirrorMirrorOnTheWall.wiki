@@ -16,11 +16,10 @@ Team:-
 
 [Research Presentation](https://docs.google.com/presentation/d/1V9zrzfBYujcKjb_uEVLkKUsWA_slXS_MIxbOVQoKvaQ/edit?usp=sharing)
 
-Persona Template
+[Persona Template](https://drive.google.com/file/d/1fZQvBPzJeQguZ7E2o726RT1Ya8U7VAK1/view?usp=sharing)
 
 [Draft of Final Presentation](https://docs.google.com/presentation/d/18cph6Fg3Sa6oFydbLuNLsxPbEv2Xh40MAZjrIsyGsuc/edit?usp=sharing)
 
 Prototype:
 
 ![InterviewImage](https://github.com/RohanKulkarni27/MirrorMirrorOnTheWall/blob/master/images/Prototype.jpeg)
-
