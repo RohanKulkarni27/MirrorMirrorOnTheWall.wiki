@@ -20,6 +20,8 @@ Team:-
 
 [Draft of Final Presentation](https://docs.google.com/presentation/d/18cph6Fg3Sa6oFydbLuNLsxPbEv2Xh40MAZjrIsyGsuc/edit?usp=sharing)
 
+[Materials needed](https://docs.google.com/spreadsheets/d/1cHmjdSplh7JimiHTvyRTuTECp5YX76GT9L4uQhmkDQM/edit?usp=sharing)
+
 Prototype:
 
 ![InterviewImage](https://github.com/RohanKulkarni27/MirrorMirrorOnTheWall/blob/master/images/Prototype.jpeg)
